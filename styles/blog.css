@@ -1,0 +1,29 @@
+section.blog_main{
+    gap: 20px;
+}
+a.read_more{
+    justify-content: center;
+    background-color: #6ebe49;
+    color: #fefefe;
+    padding: 20px 0px;
+    width: 25%;
+    transition: 0.5s ease;
+}
+.read_more:hover{
+    background-color: #3bb900;
+    color: white;
+}
+div.date{
+    justify-content: space-between;
+    gap: 40px;
+}
+article{
+    padding: 20px;
+    overflow: hidden;
+}
+.articles{
+    max-width: 1000px;
+}
+img{
+    width: 100%;
+}

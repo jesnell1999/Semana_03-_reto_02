@@ -4,37 +4,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nosotros</title>
+    <link rel="stylesheet" href="styles/index.css">
 </head>
 <body>
     <header>
-        <h1>Tienda<font color="sky blue">Muebles</font></h1>
-        <nav>
-            <h3><a href="index.html">Inicio</a>
-            <a href="nosotros.html">Nosotros</a>
-            <a href="tienda.html">Tienda</a>
-            <a href="blog.html">Blog</a>
-            <a href="galeria.html">Galeria</a>
-            <a href="contacto.html">Contacto</a></h3>
+        <h1>Tienda <span class="h2">Muebles</span></h1>
+        <hr>
+        <nav class="header">
+            <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="tienda.html">Tienda</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            </ul>
         </nav>
     </header>
-    <hr>
     <main>
-        <section>
-            <h2>Sobre Nosotros</h2>
-            <div>
-                <img src="img/nosotros.jpg" alt="" width="50%">
-            </div>
-            <div>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores debitis quis consectetur animi beatae mollitia itaque ea dicta eos. Totam repellat temporibus autem aspernatur necessitatibus perspiciatis ea iste laborum ipsum!</p>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores debitis quis consectetur animi beatae mollitia itaque ea dicta eos. Totam repellat temporibus autem aspernatur necessitatibus perspiciatis ea iste laborum ipsum!</p>
+        <section class="contenedor_nosotros">
+            <h2 class="align_center">Sobre Nosotros</h2>
+            <div class="flex">
+                <img src="img/nosotros.jpg" alt="" width="">
+                    <div class="nosotros_article">
+                    <p>
+                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Officia ullam impedit qui sequi nostrum mollitia culpa autem sint aspernatur corporis quibusdam temporibus labore adipisci veniam porro, vel odio optio dolores?
+                    </p>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt, fuga perspiciatis. Ab, repellendus fuga deleniti aut quis dignissimos officiis perspiciatis. Harum animi quos, incidunt culpa in nam rem veniam laboriosam?
+                    </p>
+                </div>
             </div>
         </section>
     </main>
     <hr>
-    <footer>
+        <footer>
         <nav>
             <div>
-                <h2>Categorias</h2>
+                <h3>Categorias</h3>
                 <a href="">Cocina</a><br>
                 <a href="">Oficina</a><br>
                 <a href="">Jardin</a><br>
@@ -42,7 +49,7 @@
                 <a href="">Dormitorios</a>
             </div>
             <div>
-                <h2>Sobre Nosotros</h2>
+                <h3>Sobre Nosotros</h3>
                 <a href="">Nuestra Historia</a><br>
                 <a href="">Mision, Vision y Valores</a><br>
                 <a href="">Carreras</a><br>
@@ -50,13 +57,14 @@
                 <a href="">Terminos del Servicio</a>
             </div>
             <div>
-                <h2>Soporte</h2>
+                <h3>Soporte</h3>
                 <a href="">Preguntas Frecuentes</a><br>
                 <a href="">Ayuda en linea</a><br>
                 <a href="">Confiana y Seguridad</a>
             </div>
         </nav>
-        Todos los derechos Reservados, TiendaMuebles
+        <p class="align_center">
+            Todos los derechos Reservados, TiendaMuebles</p>
     </footer>
 </body>
 </html>

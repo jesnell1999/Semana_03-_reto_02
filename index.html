@@ -4,142 +4,165 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tienda Muebles</title>
+    <link rel="stylesheet" href="styles/index.css">
 </head>
 <body>
     <header>
-        <h1>Tienda<font color="sky blue">Muebles</font></h1>
-        <nav>
-            <h3><a href="index.html">Inicio</a>
-            <a href="nosotros.html">Nosotros</a>
-            <a href="tienda.html">Tienda</a>
-            <a href="blog.html">Blog</a>
-            <a href="galeria.html">Galeria</a>
-            <a href="contacto.html">Contacto</a></h3>
+        <h1>Tienda <span class="h2">Muebles</span></h1>
+        <hr>
+        <nav class="header">
+            <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="tienda.html">Tienda</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            </ul>
         </nav>
     </header>
-    <hr>
     <main>
-        <img src="img/principal.jpg" alt="" width="100%">
-        <section id="Categoria">
-            <h2>Categoria de Productos</h2>
-            <div>
-                <img src="img/categoria1.jpg" alt="" width="25%"><br>
-                Oficina
-            </div>
-            <div>
-                <img src="img/categoria2.jpg" alt="" width="25%"><br>
-                Hogar
-            </div>
-            <div>
-                <img src="img/categoria3.jpg" alt="" width="25%"><br>
-                Cocina
+        <div class="hero_image">
+            <img src="img/principal.jpg" alt="" width="100%">
+        </div>
+        <section class="contenedor_categorias">
+            <h2 class="align_center">Categoria de Productos</h2>
+            <div class="categorias">
+                <div>
+                <img class="categoria"
+                src="img/categoria1.jpg" alt="" width="25%"><br>
+                <p>Oficina</p>
+                </div>
+                <div>
+                <img class="categoria"
+                src="img/categoria2.jpg" alt="" width="25%"><br>
+                <p>Hogar</p>
+                </div>
+                <div>
+                <img class="categoria"
+                src="img/categoria3.jpg" alt="" width="25%"><br>
+                <p>Cocina</p>
+                </div>
             </div>
         </section>
-        <br>
-        <section id="nosotros">
-            <div>
-                <img src="img/nosotros.jpg" alt="" width="50%">
-            </div>
-            <div>
-                <h2>Sobre Nosotros</h2>
+        <section class="contenedor_nosotros flex background_blue">
+            <img src="img/nosotros.jpg" alt="" width="">
+            <div class="nosotros_article">
+                <h2 class="aling_center">Sobre Nosotros</h2>
+                <p>
                 Lorem ipsum dolor, sit amet consectetur adipisicing elit. Officia ullam impedit qui sequi nostrum mollitia culpa autem sint aspernatur corporis quibusdam temporibus labore adipisci veniam porro, vel odio optio dolores?
+                </p>
             </div>
         </section>
-        <br>
-        <section id="productos">
-            <h2>Nuestros Productos</h2>
-                <article>
-                    <img src="img/producto1.jpg" alt="" width="75%">
-                    <h3>Producto 1</h3>
-                    <p>
-                        Proin condimentum sodales risus ut aliquet. Nunc eu neque quis sapien feugiat posuere sed nec mauris.
-                        <br>
-                        $1,000.000.00
-                    </p>
-                    <button>
+        <section class="contenedor_productos">
+            <h2 class="align_center">
+                Nuestros Productos
+            </h2>
+            <article class="main background_blue">
+                <img src="img/producto1.jpg" alt="" width="">
+                <div class="">
+                        <h3>Producto 1</h3>
+                        <p>
+                            Proin condimentum sodales risus ut aliquet. Nunc eu neque quis sapien feugiat posuere sed nec mauris.
+                        </p>
+                        <p class="price">
+                            $1,000.000.00
+                        </p>
+                        <button>
                         AGREGAR AL CARRITO
                     </button>
+                </div>
+            </article>
+            <div class="fila_2">
+                <article class="card background_blue">
+                    <img src="img/producto2.jpg" alt="" width="">
+                    <div class="content">
+                        <h3>Producto 2</h3>
+                        <p>
+                            Proin condimentum sodales risus ut aliquet. Nunc eu neque quis sapien feugiat posuere sed nec mauris.
+                        <p class="price">
+                            $1,000,000.00
+                        </p>
+                        </p>
+                        <button>
+                            AGREGAR AL CARRITO
+                        </button>
+                    </div>
                 </article>
-                <br>
-                <article>
-                    <img src="img/producto2.jpg" alt="" width="50%">
-                    <h3>Producto 2</h3>
-                    <p>
-                        Proin condimentum sodales risus ut aliquet. Nunc eu neque quis sapien feugiat posuere sed nec mauris.
-                        <br>
-                        $1,000,000.00
-                    </p>
-                    <button>
-                        AGREGAR AL CARRITO
-                    </button>
+                <article class="card background_blue">
+                    <img src="img/galeria_06.jpg" alt="" width="">
+                    <div class="content">
+                        <h3>Producto 3</h3>
+                        <p>
+                            Proin condimentum sodales risus ut aliquet. Nunc eu neque quis sapien feugiat posuere sed nec mauris.
+                            <p class="price">
+                                $1,000,000.00
+                            </p>
+                        </p>
+                        <button>
+                            AGREGAR AL CARRITO
+                        </button>
+                    </div>
                 </article>
-                <br>
-                <article>
-                    <img src="img/galeria_06.jpg" alt="" width="50%">
-                    <h3>
-                    Producto 3
-                    </h3>
-                    <p>
-                        Proin condimentum sodales risus ut aliquet. Nunc eu neque quis sapien feugiat posuere sed nec mauris.
-                        <br>
-                        $1,000,000.00
-                    </p>
-                    <button>
-                        AGREGAR AL CARRITO
-                    </button>
+            </div>
+            <div class="fila_3">
+                <article class="card background_blue">
+                    <img src="img/producto4.jpg" alt="" width="">
+                    <div class="content">
+                        <h3>Producto 4</h3>
+                        <p>
+                            Proin condimentum sodales risus ut aliquet. Nunc eu neque quis sapien feugiat posuere sed nec mauris.
+                        </p>
+                        <p class="price">
+                            $1,000,000.00
+                        </p>
+                        <button>
+                            AGREGAR AL CARRITO
+                        </button>
+                    </div>
                 </article>
-                <br>
-                <article>
-                    <img src="img/producto4.jpg" alt="" width="25%">
-                    <h3>
-                    Producto 4
-                    </h3>
-                    <p>
-                        Proin condimentum sodales risus ut aliquet. Nunc eu neque quis sapien feugiat posuere sed nec mauris.
-                        <br>
-                        $1,000,000.00
-                    </p>
-                    <button>
-                        AGREGAR AL CARRITO
-                    </button>
+                <article class="card background_blue">
+                    <img src="img/producto5.jpg" alt="" width="">
+                    <div class="content">
+                        <h3>
+                        Producto 5
+                        </h3>
+                        <p>
+                            Proin condimentum sodales risus ut aliquet. Nunc eu neque quis sapien feugiat posuere sed nec mauris.
+                        </p>
+                        <p class="price">
+                            $1,000,000.00
+                        </p>
+                        <button>
+                            AGREGAR AL CARRITO
+                        </button>
+                    </div>
                 </article>
-                <br>
-                <article>
-                    <img src="img/producto5.jpg" alt="" width="25%">
-                    <h3>
-                    Producto 5
-                    </h3>
-                    <p>
-                        Proin condimentum sodales risus ut aliquet. Nunc eu neque quis sapien feugiat posuere sed nec mauris.
-                        <br>
-                        $1,000,000.00
-                    </p>
-                    <button>
-                        AGREGAR AL CARRITO
-                    </button>
+                <article class="card background_blue">
+                        <img src="img/producto6.jpg" alt="" width="">
+                        <div class="content">
+                            <h3>
+                                Producto 6
+                            </h3>
+                            <p>
+                                Proin condimentum sodales risus ut aliquet. Nunc eu neque quis sapien feugiat posuere sed nec mauris.
+                            </p>
+                            <p class="price">
+                                $1,000,000.00
+                            </p>
+                            <button>
+                                AGREGAR AL CARRITO
+                            </button>
+                        </div>
                 </article>
-                <br>
-                <article>
-                    <img src="img/producto6.jpg" alt="" width="25%">
-                    <h3>
-                    Producto 6
-                    </h3>
-                    <p>
-                        Proin condimentum sodales risus ut aliquet. Nunc eu neque quis sapien feugiat posuere sed nec mauris.
-                    <br>
-                        $1,000,000.00
-                    </p>
-                    <button>
-                        AGREGAR AL CARRITO
-                    </button>
-                </article>
+            </div>
         </section>
     </main>
     <hr>
     <footer>
         <nav>
             <div>
-                <h2>Categorias</h2>
+                <h3>Categorias</h3>
                 <a href="">Cocina</a><br>
                 <a href="">Oficina</a><br>
                 <a href="">Jardin</a><br>
@@ -147,7 +170,7 @@
                 <a href="">Dormitorios</a>
             </div>
             <div>
-                <h2>Sobre Nosotros</h2>
+                <h3>Sobre Nosotros</h3>
                 <a href="">Nuestra Historia</a><br>
                 <a href="">Mision, Vision y Valores</a><br>
                 <a href="">Carreras</a><br>
@@ -155,13 +178,14 @@
                 <a href="">Terminos del Servicio</a>
             </div>
             <div>
-                <h2>Soporte</h2>
+                <h3>Soporte</h3>
                 <a href="">Preguntas Frecuentes</a><br>
                 <a href="">Ayuda en linea</a><br>
                 <a href="">Confiana y Seguridad</a>
             </div>
         </nav>
-        Todos los derechos Reservados, TiendaMuebles
+        <p class="align_center">
+            Todos los derechos Reservados, TiendaMuebles</p>
     </footer>
 </body>
 </html>
